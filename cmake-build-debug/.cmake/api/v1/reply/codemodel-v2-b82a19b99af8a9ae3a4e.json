@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-81e7d4b01494ac3505b1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "W3C_Object_Oriented_XML_Framework",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "benchmark_xml_framework::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-benchmark_xml_framework-Debug-94d633e3ae7b60116427.json",
+					"name" : "benchmark_xml_framework",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "example_basic::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-example_basic-Debug-570437c4d16dea19625d.json",
+					"name" : "example_basic",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "example_v400_features::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-example_v400_features-Debug-525c8d4740153b8bf52f.json",
+					"name" : "example_v400_features",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_xml_framework::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_xml_framework-Debug-cce26d4a57f9822c0bdf.json",
+					"name" : "test_xml_framework",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xml_framework_compiled::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xml_framework_compiled-Debug-009d1c397c87176b9e82.json",
+					"name" : "xml_framework_compiled",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug",
+		"source" : "C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

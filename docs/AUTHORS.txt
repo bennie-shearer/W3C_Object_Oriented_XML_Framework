@@ -1,0 +1,26 @@
+XML Framework v4.0.0 Enterprise Edition
+=======================================
+
+Author
+------
+Bennie Shearer (retired)
+
+
+Acknowledgments
+---------------
+Thanks to all my C++ mentors through the years
+
+Special Thanks
+--------------
+
+| Organization                      | Website                            |
+|-----------------------------------|------------------------------------|
+| XML by W3C                        | https://www.w3.org/                |
+| CLion by JetBrains s.r.o.         | https://www.jetbrains.com/clion/   |
+| Claude by Anthropic PBC           | https://www.anthropic.com/         |
+
+
+Copyright
+---------
+Copyright (c) 2025 Bennie Shearer
+MIT License

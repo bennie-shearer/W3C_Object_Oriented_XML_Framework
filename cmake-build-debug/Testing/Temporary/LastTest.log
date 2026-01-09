@@ -1,0 +1,207 @@
+Start testing: Jan 09 12:29 Central Standard Time
+----------------------------------------------------------
+1/1 Testing: XmlFrameworkTests
+1/1 Test: XmlFrameworkTests
+Command: "C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/test_xml_framework.exe"
+Directory: C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug
+"XmlFrameworkTests" start time: Jan 09 12:29 Central Standard Time
+Output:
+----------------------------------------------------------
+
++--------------------------------------------------------------+
+|       W3C Object Oriented XML Framework v4.2.8 - Comprehensive Test Suite        |
+|                      2026-01-09                           |
++--------------------------------------------------------------+
+
++- Section 1: Basic Parsing Tests -----------------------------+
+  parse_simple_element... [32mPASSED[0m
+  parse_element_with_text... [32mPASSED[0m
+  parse_nested_elements... [32mPASSED[0m
+  parse_multiple_children... [32mPASSED[0m
+  parse_attributes_basic... [32mPASSED[0m
+  parse_attributes_with_quotes... [32mPASSED[0m
+  parse_xml_declaration... [32mPASSED[0m
+  parse_cdata_section... [32mPASSED[0m
+  parse_comments... [32mPASSED[0m
+  parse_processing_instruction... [32mPASSED[0m
+  parse_entity_predefined... [32mPASSED[0m
+  parse_entity_numeric... [32mPASSED[0m
+  parse_attribute_entities... [32mPASSED[0m
+  parse_mixed_content... [32mPASSED[0m
+  parse_whitespace_handling... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 2: XPath Query Tests -------------------------------+
+  xpath_simple_path... [32mPASSED[0m
+  xpath_descendant... [32mPASSED[0m
+  xpath_attribute_predicate... [32mPASSED[0m
+  xpath_position_predicate... [32mPASSED[0m
+  xpath_wildcard... [32mPASSED[0m
+  xpath_attribute_exists... [32mPASSED[0m
+  xpath_text_content... [32mPASSED[0m
+  xpath_combined_predicates... [32mPASSED[0m
+  xpath_deep_nesting... [32mPASSED[0m
+  xpath_functions_floor... [32mPASSED[0m
+  xpath_functions_ceiling... [32mPASSED[0m
+  xpath_functions_string_length... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 3: Serialization Tests -----------------------------+
+  serialize_simple... [32mPASSED[0m
+  serialize_with_attributes... [32mPASSED[0m
+  serialize_with_text... [32mPASSED[0m
+  serialize_nested... [32mPASSED[0m
+  serialize_entity_escaping... [32mPASSED[0m
+  serialize_cdata... [32mPASSED[0m
+  serialize_comment... [32mPASSED[0m
+  serialize_pretty_print... [32mPASSED[0m
+  serialize_minified... [32mPASSED[0m
+  serialize_roundtrip... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 4: Builder Pattern Tests ---------------------------+
+  builder_basic... [32mPASSED[0m
+  builder_nested... [32mPASSED[0m
+  builder_multiple_children... [32mPASSED[0m
+  builder_element_shorthand... [32mPASSED[0m
+  builder_with_cdata... [32mPASSED[0m
+  builder_with_comment... [32mPASSED[0m
+  builder_deep_nesting... [32mPASSED[0m
+  builder_document... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 5: Streaming Parser Tests --------------------------+
+  stream_reader_basic... [32mPASSED[0m
+  stream_reader_text... [32mPASSED[0m
+  stream_reader_attributes... [32mPASSED[0m
+  stream_reader_stop... [32mPASSED[0m
+  stream_writer_basic... [32mPASSED[0m
+  stream_writer_cdata... [32mPASSED[0m
+  stream_writer_comment... [32mPASSED[0m
+  stream_writer_empty_element... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 6: Validation Tests --------------------------------+
+  validation_callback_element... [32mPASSED[0m
+  validation_callback_attribute... [32mPASSED[0m
+  validation_callback_text... [32mPASSED[0m
+  validation_success... [32mPASSED[0m
+  schema_validator_type_string... [32mPASSED[0m
+  schema_validator_type_integer... [32mPASSED[0m
+  schema_required_element... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 7: Crypto/Encoding Tests ---------------------------+
+  base64_encode_basic... [32mPASSED[0m
+  base64_decode_basic... [32mPASSED[0m
+  base64_roundtrip... [32mPASSED[0m
+  base64_empty_string... [32mPASSED[0m
+  xor_cipher_basic... [32mPASSED[0m
+  xor_cipher_base64... [32mPASSED[0m
+  simple_hash_basic... [32mPASSED[0m
+  simple_hash_different... [32mPASSED[0m
+  simple_hash_hex... [32mPASSED[0m
+  document_signing... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 8: Event System Tests ------------------------------+
+  event_listener_add... [32mPASSED[0m
+  event_listener_multiple... [32mPASSED[0m
+  event_listener_remove... [32mPASSED[0m
+  event_types... [32mPASSED[0m
+  event_data... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 9: Comparison Tests --------------------------------+
+  compare_equal_documents... [32mPASSED[0m
+  compare_different_tags... [32mPASSED[0m
+  compare_different_attributes... [32mPASSED[0m
+  compare_different_text... [32mPASSED[0m
+  compare_summary... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 10: Template Engine Tests --------------------------+
+  template_basic_substitution... [32mPASSED[0m
+  template_multiple_variables... [32mPASSED[0m
+  template_repeated_variable... [32mPASSED[0m
+  template_extract_variables... [32mPASSED[0m
+  template_custom_delimiters... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 11: Miscellaneous Tests ----------------------------+
+  version_info... [32mPASSED[0m
+  config_constants... [32mPASSED[0m
+  error_code_strings... [32mPASSED[0m
+  severity_strings... [32mPASSED[0m
+  error_collection... [32mPASSED[0m
+  string_pool... [32mPASSED[0m
+  binary_xml_roundtrip... [32mPASSED[0m
+  document_cloning... [32mPASSED[0m
+  file_io... [32mPASSED[0m
+  enhanced_statistics... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 12: v4.2.6 Feature Tests -------------------------+
+  v426_get_path... [32mPASSED[0m
+  v426_get_child_text... [32mPASSED[0m
+  v426_has_child_elements... [32mPASSED[0m
+  v426_count_children_by_tag... [32mPASSED[0m
+  v426_remove_all_children_by_tag... [32mPASSED[0m
+  v426_swap_children... [32mPASSED[0m
+  v426_sort_children_by_tag... [32mPASSED[0m
+  v426_attribute_type_conversions... [32mPASSED[0m
+  v426_document_is_empty... [32mPASSED[0m
+  v426_document_clear... [32mPASSED[0m
+  v426_get_element_count... [32mPASSED[0m
+  v426_child_element_count... [32mPASSED[0m
+  v426_get_child_elements... [32mPASSED[0m
+  v426_get_element_by_path... [32mPASSED[0m
+  v426_contains_element... [32mPASSED[0m
++---------------------------------------------------------------+
+
++- Section 13: v4.2.8 Additional Feature Tests -------------------+
+  v427_get_next_sibling... [32mPASSED[0m
+  v427_get_previous_sibling... [32mPASSED[0m
+  v427_get_sibling_index... [32mPASSED[0m
+  v427_is_first_last_child... [32mPASSED[0m
+  v427_create_child... [32mPASSED[0m
+  v427_has_text_content... [32mPASSED[0m
+  v427_get_trimmed_text... [32mPASSED[0m
+  v427_get_attribute_list... [32mPASSED[0m
+  v427_structurally_equals... [32mPASSED[0m
++---------------------------------------------------------------+
+
++--------------------------------------------------------------+
+|                        TEST SUMMARY                          |
++--------------------------------------------------------------+
+|  Category           | Passed                                 |
++--------------------------------------------------------------+
+|  Parsing            | 15                                     |
+|  XPath              | 12                                     |
+|  Serialization      | 10                                     |
+|  Builder            |  8                                     |
+|  Streaming          |  8                                     |
+|  Validation         |  7                                     |
+|  Crypto/Encoding    | 10                                     |
+|  Events             |  5                                     |
+|  Comparison         |  5                                     |
+|  Templates          |  5                                     |
+|  Miscellaneous      | 10                                     |
+|  v4.2.6 Features    | 15                                     |
+|  v4.2.8 Features    |  9                                     |
++--------------------------------------------------------------+
+|  TOTAL: 119 passed, 0 failed, 0 skipped (100.0%)           |
+|  Duration: 4 ms                                            |
++--------------------------------------------------------------+
+
+[32m[OK] All tests passed![0m
+
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"XmlFrameworkTests" end time: Jan 09 12:29 Central Standard Time
+"XmlFrameworkTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 09 12:29 Central Standard Time

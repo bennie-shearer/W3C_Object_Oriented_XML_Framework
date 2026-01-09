@@ -1,0 +1,12 @@
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/xml_framework_compiled.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/test_xml_framework.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/example_basic.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/example_v400_features.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/benchmark_xml_framework.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/test.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/list_install_components.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/install.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/install/local.dir
+C:/Users/Benni/CLionProjects/W3C_Objected_Oriented_XML_Framework/cmake-build-debug/CMakeFiles/install/strip.dir

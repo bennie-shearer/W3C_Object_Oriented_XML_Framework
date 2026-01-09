@@ -1,0 +1,11 @@
+# ninja log v6
+4	2611	7896865686506219	CMakeFiles/xml_framework_compiled.dir/src/xml_framework.cpp.obj	7bff72cff43adde6
+18	2703	7896865686647509	CMakeFiles/example_v400_features.dir/examples/example_v400_features.cpp.obj	e6f032f3c1593c6e
+2614	2995	7896865712607434	libxml_framework_compiled.a	2be5d656f496b053
+14	3038	7896865686606209	CMakeFiles/example_basic.dir/examples/example_basic.cpp.obj	748138f658c0b78
+2995	3864	7896865716421632	example_v400_features.exe	933bc8c0a02dc9db
+3038	4171	7896865716845699	example_basic.exe	81c34d2512537f52
+9	4536	7896865686556207	CMakeFiles/test_xml_framework.dir/tests/test_xml_framework.cpp.obj	4d6fa65d6edec352
+23	5354	7896865686697504	CMakeFiles/benchmark_xml_framework.dir/benchmarks/benchmark_xml_framework.cpp.obj	c1d441e646da3558
+5355	5900	7896865740015893	benchmark_xml_framework.exe	1e3687a16d3dc3b4
+4536	6873	7896865731827116	test_xml_framework.exe	7fbeaa68410087d9
